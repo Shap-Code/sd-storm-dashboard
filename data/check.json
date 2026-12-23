@@ -1,20 +1,20 @@
 {
- "fetched": "2026-12-23T00:52:38.659389+00:00",
+ "fetched": "2026-12-23T06:39:42.544888+00:00",
  "goes": {
   "error": "<urlopen error [Errno -5] No address associated with hostname>"
  },
  "goes_frames": [
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/22/goes-18---conus/geocolor/20261222234617/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/22/goes-18---conus/geocolor/20261222235117/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/22/goes-18---conus/geocolor/20261222235617/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223000117/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223000617/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223001117/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223001617/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223002117/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223002617/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223003117/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223003617/00/000_000.png",
-  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223004117/00/000_000.png"
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223053117/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223053617/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223054117/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223054617/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223055117/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223055617/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223060117/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223060617/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223061117/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223061617/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223062117/00/000_000.png",
+  "https://slider.cira.colostate.edu/data/imagery/2026/12/23/goes-18---conus/geocolor/20261223062617/00/000_000.png"
  ]
 }
